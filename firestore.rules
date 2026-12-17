@@ -1,0 +1,11 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+ function admin(){return request.auth != null && request.auth.token.admin == true;}
+ match /public/site {allow read: if true; allow write: if admin();}
+ match /enquiries/{id} {
+ allow create: if request.resource.data.keys().hasOnly(['details','date','closed']) && request.resource.data.details is string && request.resource.data.details.size() > 0 && request.resource.data.details.size() <= 20000 && request.resource.data.date is string && request.resource.data.date.size() <= 30 && request.resource.data.closed == false;
+ allow read,update,delete: if admin();
+ }
+ }
+}
