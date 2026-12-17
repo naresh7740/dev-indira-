@@ -1,0 +1,457 @@
+[
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/about/01.jpg",
+    "path": "public/photos/about/01.jpg",
+    "width": 450,
+    "height": 600,
+    "bytes": 210618
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/about/02.jpg",
+    "path": "public/photos/about/02.jpg",
+    "width": 260,
+    "height": 300,
+    "bytes": 102212
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/about/03.jpg",
+    "path": "public/photos/about/03.jpg",
+    "width": 450,
+    "height": 480,
+    "bytes": 286001
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/about/banner.jpg",
+    "path": "public/photos/about/banner.jpg",
+    "width": 5231,
+    "height": 3487,
+    "bytes": 6806547
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/collection/bg-1.jpg",
+    "path": "public/photos/collection/bg-1.jpg",
+    "width": 690,
+    "height": 700,
+    "bytes": 402965
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/collection/bg-2.jpg",
+    "path": "public/photos/collection/bg-2.jpg",
+    "width": 500,
+    "height": 700,
+    "bytes": 317556
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/hero/bg-5.jpg",
+    "path": "public/photos/hero/bg-5.jpg",
+    "width": 1920,
+    "height": 839,
+    "bytes": 674547
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/hero/bg-6.jpg",
+    "path": "public/photos/hero/bg-6.jpg",
+    "width": 1920,
+    "height": 839,
+    "bytes": 745437
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/hero/bg.jpg",
+    "path": "public/photos/hero/bg.jpg",
+    "width": 1920,
+    "height": 839,
+    "bytes": 691045
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/instagram/07.jpg",
+    "path": "public/photos/instagram/07.jpg",
+    "width": 305,
+    "height": 340,
+    "bytes": 125096
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/instagram/08.jpg",
+    "path": "public/photos/instagram/08.jpg",
+    "width": 305,
+    "height": 340,
+    "bytes": 108724
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/instagram/09.jpg",
+    "path": "public/photos/instagram/09.jpg",
+    "width": 305,
+    "height": 340,
+    "bytes": 126578
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/instagram/10.jpg",
+    "path": "public/photos/instagram/10.jpg",
+    "width": 305,
+    "height": 340,
+    "bytes": 56714
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/instagram/11.jpg",
+    "path": "public/photos/instagram/11.jpg",
+    "width": 305,
+    "height": 340,
+    "bytes": 67203
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/instagram/12.jpg",
+    "path": "public/photos/instagram/12.jpg",
+    "width": 305,
+    "height": 340,
+    "bytes": 151318
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/10.jpg",
+    "path": "public/photos/news/10.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 71778
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/11.jpg",
+    "path": "public/photos/news/11.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 31992
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/12.jpg",
+    "path": "public/photos/news/12.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 68865
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/13.jpg",
+    "path": "public/photos/news/13.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 35401
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/14.jpg",
+    "path": "public/photos/news/14.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 72836
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/15.jpg",
+    "path": "public/photos/news/15.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 45545
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/16.jpg",
+    "path": "public/photos/news/16.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 32375
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/17.jpg",
+    "path": "public/photos/news/17.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 34545
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/18.jpg",
+    "path": "public/photos/news/18.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 85979
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/19.jpg",
+    "path": "public/photos/news/19.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 41978
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/20.jpg",
+    "path": "public/photos/news/20.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 47986
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/21.jpg",
+    "path": "public/photos/news/21.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 80893
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/22.jpg",
+    "path": "public/photos/news/22.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 32092
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/23.jpg",
+    "path": "public/photos/news/23.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 51060
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/24.jpg",
+    "path": "public/photos/news/24.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 51165
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/25.jpg",
+    "path": "public/photos/news/25.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 55219
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/27.jpg",
+    "path": "public/photos/news/27.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 58824
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/28.jpg",
+    "path": "public/photos/news/28.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 37301
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/30.jpg",
+    "path": "public/photos/news/30.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 36552
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/31.jpg",
+    "path": "public/photos/news/31.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 43067
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/32.jpg",
+    "path": "public/photos/news/32.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 41179
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/33.jpg",
+    "path": "public/photos/news/33.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 62401
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/34.jpg",
+    "path": "public/photos/news/34.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 62208
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/35.jpg",
+    "path": "public/photos/news/35.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 59379
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/36.jpg",
+    "path": "public/photos/news/36.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 109721
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/38.jpg",
+    "path": "public/photos/news/38.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 74116
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/39.jpg",
+    "path": "public/photos/news/39.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 68085
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/40.jpg",
+    "path": "public/photos/news/40.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 34141
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/41.jpg",
+    "path": "public/photos/news/41.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 26020
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/42.jpg",
+    "path": "public/photos/news/42.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 64781
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/8.jpg",
+    "path": "public/photos/news/8.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 30386
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/news/9.jpg",
+    "path": "public/photos/news/9.jpg",
+    "width": 398,
+    "height": 250,
+    "bytes": 45516
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/product/16.jpg",
+    "path": "public/photos/product/16.jpg",
+    "width": 276,
+    "height": 313,
+    "bytes": 73768
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/product/17.jpg",
+    "path": "public/photos/product/17.jpg",
+    "width": 276,
+    "height": 313,
+    "bytes": 48331
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/product/18.jpg",
+    "path": "public/photos/product/18.jpg",
+    "width": 276,
+    "height": 313,
+    "bytes": 68368
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/product/19.jpg",
+    "path": "public/photos/product/19.jpg",
+    "width": 276,
+    "height": 313,
+    "bytes": 93777
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/product/20.jpg",
+    "path": "public/photos/product/20.jpg",
+    "width": 276,
+    "height": 313,
+    "bytes": 76561
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/product/21.jpg",
+    "path": "public/photos/product/21.jpg",
+    "width": 276,
+    "height": 313,
+    "bytes": 54868
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/product/22.jpg",
+    "path": "public/photos/product/22.jpg",
+    "width": 276,
+    "height": 313,
+    "bytes": 86653
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/product/23.jpg",
+    "path": "public/photos/product/23.jpg",
+    "width": 276,
+    "height": 313,
+    "bytes": 59562
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/shop/08.jpg",
+    "path": "public/photos/shop/08.jpg",
+    "width": 282,
+    "height": 520,
+    "bytes": 107057
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/shop/09.jpg",
+    "path": "public/photos/shop/09.jpg",
+    "width": 282,
+    "height": 520,
+    "bytes": 123654
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/shop/10.jpg",
+    "path": "public/photos/shop/10.jpg",
+    "width": 282,
+    "height": 520,
+    "bytes": 200853
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/shop/11.jpg",
+    "path": "public/photos/shop/11.jpg",
+    "width": 282,
+    "height": 520,
+    "bytes": 92405
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/shop/shop-1.jpg",
+    "path": "public/photos/shop/shop-1.jpg",
+    "width": 282,
+    "height": 300,
+    "bytes": 153217
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/shop/shop-2.jpg",
+    "path": "public/photos/shop/shop-2.jpg",
+    "width": 282,
+    "height": 300,
+    "bytes": 132523
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/shop/shop-3.jpg",
+    "path": "public/photos/shop/shop-3.jpg",
+    "width": 282,
+    "height": 300,
+    "bytes": 143190
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/shop/shop-4.jpg",
+    "path": "public/photos/shop/shop-4.jpg",
+    "width": 282,
+    "height": 300,
+    "bytes": 143031
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/shop/shop-5.jpg",
+    "path": "public/photos/shop/shop-5.jpg",
+    "width": 282,
+    "height": 300,
+    "bytes": 149262
+  },
+  {
+    "url": "https://nr-enterprises.co.in/assets/img/shop/shop-6.jpg",
+    "path": "public/photos/shop/shop-6.jpg",
+    "width": 282,
+    "height": 300,
+    "bytes": 143103
+  }
+]
